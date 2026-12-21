@@ -1,3 +1,43 @@
+# GPAL License
+
+**Software Decisions, Inc. (SDi)**  
+Copyright (c) 2026 Software Decisions, Inc.
+
+GPAL (Generally Positive Automation Library) is open source software from Software Decisions, Inc., licensed under the **Apache License, Version 2.0**. You may use it free of charge in any project, personal or commercial, and copy, modify and redistribute it under the terms below.
+
+Every earlier release, including GPAL 1.1.3 and all versions before it, is also licensed under the Apache License, Version 2.0, in place of the license it was first released under.
+
+## **The GPAL Integrity Standard**
+Unlike many closed-source libraries, GPAL is built on a "Generally Positive" philosophy. This means:
+*   **No Backdoors:** We do not include hidden access or "phone-home" features.
+*   **Total Privacy:** We do not track your usage, collect telemetry, or spy on your data.
+*   **Open Future:** We promise that your workflows will never be left in the dark.
+
+## **Credits & Acknowledgments**
+GPAL was conceived, architected, and primarily implemented by **Michael B. Vederman**, CEO of Software Decisions, Inc. 
+
+Related products developed under Software Decisions, Inc.:
+- **OttoMatic** GPAL browser recorder: Developed by Michael B. Vederman.
+- **OttoMatic Desktop** GPAL application recorder: Developed by Michael B. Vederman.
+- **OttoMagic** GPAL browser REST API executor: Developed by Scott Ramirtha.
+- **GPALRestAPI**: Developed by Michael B. Vederman.
+- **GPAL Studio**: Developed by Bryan Alvarez Pandozi.
+
+## **Trademarks**
+"GPAL", "OttoMatic", "OttoMatic Desktop", "OttoMagic", "GPALRestAPI", "GPAL Studio", and related logos are trademarks of Software Decisions, Inc. Use of these names is permitted only to describe the incorporation of the library (e.g., "Powered by GPAL").
+
+
+## License
+
+Copyright 2026 Software Decisions, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+
+```text
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -174,28 +214,8 @@
       of your accepting any such warranty or additional liability.
 
    END OF TERMS AND CONDITIONS
+```
 
-   APPENDIX: How to apply the Apache License to your work.
+---
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
-
-   Copyright [yyyy] [name of copyright owner]
-
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
-
-       http://www.apache.org/licenses/LICENSE-2.0
-
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+Questions: [GPAL][@][sditx.com]
